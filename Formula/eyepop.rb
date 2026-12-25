@@ -1,28 +1,28 @@
 class Eyepop < Formula
   desc "CLI for interacting with the EyePop AI platform"
   homepage "https://eyepop.ai"
-  version "0.34.0"
+  version "0.34.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.0/eyepop-v0.34.0-aarch64-apple-darwin.tar.gz"
-      sha256 "47dff95613086eb4375459e29e7df74888492850a140bb2a5dd00b1542cbfd54"
+      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.1/eyepop-v0.34.1-aarch64-apple-darwin.tar.gz"
+      sha256 "65f96435d436a040bee00f40631f03367f3631062eda8707dd7cfd5f2ba698d9"
     end
     on_intel do
-      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.0/eyepop-v0.34.0-x86_64-apple-darwin.tar.gz"
-      sha256 "88a50bda6c9acd171ed4e4d8bf038421c0bcd3cf4a086b80d7374ab6bc4a3f31"
+      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.1/eyepop-v0.34.1-x86_64-apple-darwin.tar.gz"
+      sha256 "2725be484dfd19175922e3b0bdd339f841707530973c7f60eb3043f7f3482185"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.0/eyepop-v0.34.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "92dc31082a1272f9d445c8fa3aef403910f8809008b8ac4792f2483fa794e1ab"
+      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.1/eyepop-v0.34.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "25efc037316029a9bd3fa0900d5df466e5d9a32b577b13d0ae5c2ffb59d3fab1"
     end
     on_intel do
-      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.0/eyepop-v0.34.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5c3de4d7c4b7b09d19efd44ed05d24520b8ed39f3dcf76c0565b361712ee36fe"
+      url "https://github.com/eyepop-ai/homebrew-eyepop/releases/download/v0.34.1/eyepop-v0.34.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a211cdedb474dc0c4c5cec44988eb06b23e16fe54f1488c10b9e69a670fbf8dc"
     end
   end
 
