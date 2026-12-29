@@ -110,6 +110,8 @@ latest_tag() {
 
 release_asset_sha256() {
   fetch_stdout "https://api.github.com/repos/$repo/releases/tags/$version" |
+    tr ',' '\n' |
+    sed 's/":[[:space:]]*"/": "/g' |
     awk -v asset="$archive" '
       index($0, "\"name\": \"" asset "\"") { in_asset = 1 }
       in_asset && index($0, "\"name\": \"") && !index($0, "\"name\": \"" asset "\"") { exit }
